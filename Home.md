@@ -1,8 +1,8 @@
 ## Dynamic Loader 
 Dynamic Loader is In Memory Java Compiler and classpath loader which enables compile both java file and code string in memory and also provides support to load supportive jars in classpath which need to compile the dynamic code.
 
-## JAVA 9 
-From java 9 dynamic compiler need java module libraries which can be export with javac params java.base/java.lang is by default exposed. 
+## JAVA module support (from version 3.0)
+The dynamic compiler needs java module libraries which can be export with javac params java.base/java.lang is by default exposed. 
 
 ```java
    DynamicCompiler dynamicCompiler = new DynamicCompiler();
